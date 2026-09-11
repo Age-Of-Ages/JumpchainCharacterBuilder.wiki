@@ -1,7 +1,7 @@
 This Wiki contains a basic set of guides to using the features of the Jumpchain Character Builder.
 
 
-Quickstart guide
+[Quickstart Guide](https://github.com/Age-Of-Ages/JumpchainCharacterBuilder/wiki/Quickstart-Guide)
 
 
 
