@@ -1,4 +1,4 @@
-* [Home]()
+* [Home](https://github.com/Age-Of-Ages/JumpchainCharacterBuilder/wiki)
 * [Quickstart Guide](Quickstart-Guide)
 * Specific Feature Guides
   * [Jumpchain Overview](Jumpchain-Overview)
