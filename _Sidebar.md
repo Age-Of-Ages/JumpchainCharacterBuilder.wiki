@@ -1,4 +1,4 @@
-* [Home](wiki)
+* [Home]()
 * [Quickstart Guide](Quickstart-Guide)
 * Specific Feature Guides
   * [Jumpchain Overview](Jumpchain-Overview)
