@@ -14,6 +14,6 @@ This menu is where you will set up all the essential options for your Chain. In 
 
 Another option you will want to note is the 'Origin Auto-discounts' selection in the Main Options panel. If this is checked, all newly created Jumps will be able to use the Origin Auto-discounts feature by default. When it is active, if the associated Origin of a Purchase matches with the one selected by the character whose build it belongs to, it will automatically be discounted by 50% or made free depending on the set threshold.
 
-### Drawback Supplement Configuration
+### Drawback Supplement Setup
 ***
 In 
