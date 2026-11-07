@@ -16,4 +16,16 @@ Another option you will want to note is the 'Origin Auto-discounts' selection in
 
 ### Drawback Supplement Setup
 ***
-In 
+In all three Supplement selections, this tab is used to set if your selected Chain Drawbacks should apply during Gauntlets and if they should be halved in value or not. Note that only Drawbacks set to apply during Gauntlets in the Drawback Supplement section will have these settings applied. 
+
+### Cosmic Warehouse/Personal Reality Options
+***
+Regardless of which option you have chosen, if you are using an incremental Supplement, meaning one that gains points per-Jump, then make sure to select the correct Jump number in the 'Supplement taken on Jump #' option. Assuming you take it at the usual time, meaning directly after your first Jump, you should probably set this option to 2, so that it starts gaining points on your third Jump.
+
+If you have selected the Personal Reality as your Cosmic Warehouse Supplement then you will have a couple extra options that should be noted. In addition to selecting your core mode, which works as expected in regards to your starting/per-Jump points, you will especially want to set the 'Supplement taken on Jump #' option correctly if you are using the Patient Jumper option. Note that this option does not respect the CURRENT maximum Jump number, so if you set it to a number higher then the number of Jumps you have currently filled out then it will calculate the Patient Jumper points as if the input number was already accurate.
+
+### Body Mod Options
+***
+Setup is simple for generic Body Mod Supplements, just follow the advice about enabling purchases if you need it. Note that the option to select when the Body Mod is taken is in the COSMIC PASSPORT section, as there are ways in which different characters could take the Supplement at different times. 
+
+For the Essential Body Mod, however, there is one thing to be noted. The only settings that mechanically alter how points are tracked are the Starting Mode, Advancement Mode, Tempered By Suffering, and EP Access Mode (With sub-settings) options. The other options are essentially cosmetic and tracked solely for the purpose of storing build data. For the named settings, they work as described in the Essential Body Mod document.
